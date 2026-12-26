@@ -1,0 +1,4 @@
+*.xlsm binary
+# よその部品（配布元と 1 バイトも変えない）
+*.min.js -text
+*.min.css -text
