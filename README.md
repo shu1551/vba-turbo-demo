@@ -12,11 +12,11 @@ Python・外部 DLL・アドインのインストールは不要で、ダウン�
 
 ## ダウンロード
 - **[全部入りの ZIP をダウンロード](https://github.com/shu1551/vba-turbo-demo/archive/refs/heads/main.zip)**（おすすめ。全部体験できます）
-- [売上サンプル表.xlsm だけをダウンロード](https://github.com/shu1551/vba-turbo-demo/raw/main/%E5%A3%B2%E4%B8%8A%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E8%A1%A8.xlsm)（「触れる分析画面」「予定カレンダー」「シフト表」の画面は開けません。隣にそれぞれのフォルダが要るためです）
+- [売上サンプル表.xlsm だけをダウンロード](https://github.com/shu1551/vba-turbo-demo/raw/main/%E5%A3%B2%E4%B8%8A%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E8%A1%A8.xlsm)（「触れる分析画面」「予定カレンダー」「シフト表」の画面は開けません。隣に `部品` フォルダが要るためです）
 
 ## 使い方（64bit 版 Windows の Excel 専用）
 1. ダウンロードした ZIP を右クリック →「プロパティ」→ 下部の **「許可する（ブロックの解除）」** にチェックを入れて OK
-2. ZIP を右クリック →「すべて展開」。`売上サンプル表.xlsm` と `分析画面`・`予定カレンダー`・`シフト画面` の 3 つのフォルダは、同じ場所に置いたままにします
+2. ZIP を右クリック →「すべて展開」。`売上サンプル表.xlsm` と `部品` フォルダは、同じ場所に置いたままにします（開くのはブックだけです。`部品` の中は触らなくて大丈夫です）
 3. 64bit 版 Windows の Excel で `売上サンプル表.xlsm` を開き、上部バーの **「コンテンツの有効化」** を押す
 4. **`Ctrl + Shift + M`** を押す（またはシート右上の **色つきのボタン** を押す）と、HTML フォームが即起動します
 
@@ -30,7 +30,7 @@ Python・外部 DLL・アドインのインストールは不要で、ダウン�
 - 上のグラフの下にあるつまみを動かすと、期間を絞れます
 - 横棒や、担当 × 分類のマスを押すと、その分だけの明細になります。もう一度押すと戻ります
 - 明細の青い数字（数量・単価）を直すと、金額が計算し直され、シートにも入ります
-- 動かすのにネットは要りません。グラフの部品は `分析画面` フォルダに入っています
+- 動かすのにネットは要りません。グラフの部品は `部品` フォルダに入っています
 
 自分の表から同じ画面を作る命令は、下の本体リポジトリにあります（`turbo-analyze`）。
 
@@ -54,7 +54,7 @@ Python・外部 DLL・アドインのインストールは不要で、ダウン�
 自分の勤務表から同じ画面を作る命令は、下の本体リポジトリにあります（`turbo-shift`。予定カレンダーは `turbo-calendar`）。
 
 ## 使っている部品
-グラフは Apache ECharts（Apache License 2.0）、明細の表は Tabulator（MIT License）、カレンダーは FullCalendar（MIT License）、シフトの計算は HiGHS（MIT License）です。ライセンスの文は `分析画面/LICENSES.txt`・`予定カレンダー/LICENSES.txt`・`シフト画面/LICENSES.txt` にあります。
+グラフは Apache ECharts（Apache License 2.0）、明細の表は Tabulator（MIT License）、カレンダーは FullCalendar（MIT License）、シフトの計算は HiGHS（MIT License）です。ライセンスの文は `部品` の中の、それぞれのフォルダの `LICENSES.txt` にあります。
 
 ## 本体リポジトリ
 - [shu1551/shu-excel-manager](https://github.com/shu1551/shu-excel-manager)
